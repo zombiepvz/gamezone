@@ -7,16 +7,16 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 
-<link rel="shortcut icon" href="http://games.tresensa.com/starburst/icons/32x32.png">
-<link rel="icon" type="image/png" sizes="32x32" href="http://games.tresensa.com/starburst/icons/32x32.png">
-<link rel="icon" type="image/png" sizes="256x256" href="http://games.tresensa.com/starburst/icons/256x256.png">
-<link rel="apple-touch-icon" href="http://games.tresensa.com/starburst/icons/256x256.png">
+<link rel="shortcut icon" href="https://zombiepvz.github.io/gamezone/starburst/games/starburst/icons/32x32.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://zombiepvz.github.io/gamezone/starburst/games/starburst/icons/32x32.png">
+<link rel="icon" type="image/png" sizes="256x256" href="https://zombiepvz.github.io/gamezone/starburst/games/starburst/icons/256x256.png">
+<link rel="apple-touch-icon" href="https://zombiepvz.github.io/gamezone/starburst/games/starburst/icons/256x256.png">
 
 <!-- Facebook meta-tags -->
-<meta property="og:url" content="http://play.tresensa.com/launch?placement=b707&line=61">
+<meta property="og:url" content="https://zombiepvz.github.io/gamezone/starburst/play/launch?placement=b707&line=61">
 <meta property="og:title" content="Starburst">
 <meta property="og:description" content="Unexplainably Juicy">
-<meta property="og:image" content="http://games.tresensa.com/starburst/banners/1024x680.jpg">
+<meta property="og:image" content="https://zombiepvz.github.io/gamezone/starburst/games/starburst/banners/1024x680.jpg">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="680">
 <meta property="og:site_name" content="Starburst">
@@ -24,10 +24,10 @@
 
 <!-- Twitter Card properties -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:player" content="http://play.tresensa.com/launch?placement=b707&line=61">
+<meta name="twitter:player" content="https://zombiepvz.github.io/gamezone/starburst/play/launch?placement=b707&line=61">
 <meta name="twitter:title" content="Starburst">
 <meta name="twitter:description" content="Unexplainably Juicy">
-<meta name="twitter:image" content="http://games.tresensa.com/starburst/banners/940x408.jpg">
+<meta name="twitter:image" content="https://zombiepvz.github.io/gamezone/starburst/games/starburst/banners/940x408.jpg">
 </head>
 <body>
 <div id="tre_container"></div>
